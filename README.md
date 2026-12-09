@@ -30,18 +30,20 @@ pip install -r requirements.txt
 - ResNet, EfficientNet, ConvNeXt-V2 and DINOv3 download automatically through `timm`.
 - UNI2-h and Virchow2 are gated. Request access on their Hugging Face pages, then run `huggingface-cli login`.
 - HoVer-NeXt uses the encoder of the Lizard ConvNeXt-V2 Base checkpoint, available in the HoVer-NeXt_Inference repository. Download it and set its path in `encoders.hovernext_ckpt` in the config.
+
+
 ## Data
  
-The tiles and point annotations used in the paper will be made available soon. Place them as follows (or edit the paths in `configs/*.yaml`):
+The images come from two public datasets, MIST (Ki67 subset) and BCData (test split), available from their original sources. Place them as follows, or edit the paths in `configs/*.yaml`:
  
 ```
 data/
 ├── MIST/
-│   ├── tiles/               # 56 RGB tiles (.png), 256 x 256
-│   └── 56_ANN_MIST.txt      # point annotations (SlideScore export)
+│   ├── tiles/               # 256 x 256 .png images
+│   └── annotations.csv      # point annotations 
 └── BCData/
     ├── images/test/         # 640 x 640 .png images
-    └── centroids_640.csv    # point annotations (image, x, y, label)
+    └── annotations.csv      # point annotations
 ```
  
 ## Usage
