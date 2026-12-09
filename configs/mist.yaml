@@ -28,7 +28,7 @@ clustering:
   seeds: [0, 1, 2, 3, 4]
 
 evaluation:
-  gt_path: data/MIST/56_ANN_MIST.txt   # SlideScore export
+  gt_path: data/MIST/56_ANN_MIST.txt   
   gt_format: slidescore
   gt_canvas: 512                       # annotations made on a 512 px canvas over 256 px tiles
   um_per_px: 0.4661
