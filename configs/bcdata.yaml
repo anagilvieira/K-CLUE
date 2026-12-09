@@ -28,7 +28,7 @@ clustering:
   seeds: [0, 1, 2, 3, 4]
 
 evaluation:
-  gt_path: data/BCData/centroids_640.csv    # made by prepare_bcdata_gt.py
+  gt_path: data/BCData/centroids_640.csv    
   gt_format: centroids
   gt_canvas: 640                            # GT coordinates in the 640 x 640 image frame
   um_per_px: 0.2239
